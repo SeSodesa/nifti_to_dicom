@@ -18,6 +18,7 @@
 !.gitattributes
 !.gitignore
 !LICENSE
+!__init__.py
 !nifti_to_dicom.py
 !readme.txt
 !requirements.txt
